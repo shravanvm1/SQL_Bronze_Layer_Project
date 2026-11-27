@@ -1,5 +1,5 @@
-# simple_data_ware_house_project
-Building a sample data ware house using SQL server
+# Bronze layer project
+Building a sample Bronze layer using SQL server
 
 # SQL Server Bronze Layer
 
@@ -15,5 +15,5 @@ This project demonstrates the Bronze Layer of a data warehouse using SQL Server 
 ### Tools Used
 - Microsoft SQL Server
 - SQL Server Management Studio (SSMS)
-- T-SQL
+
 
